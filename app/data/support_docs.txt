@@ -1,0 +1,33 @@
+VPN Troubleshooting
+
+If VPN is not connecting:
+1. Check your internet connection.
+2. Restart the VPN client.
+3. Verify your username and password.
+4. Contact the IT team if the issue persists.
+
+
+Password Reset
+
+To reset your password:
+1. Go to password.company.com
+2. Click "Forgot Password"
+3. Follow the instructions sent to your registered email.
+
+
+Outlook Troubleshooting
+
+If Outlook crashes:
+1. Restart Outlook.
+2. Clear Outlook cache.
+3. Disable recently installed add-ins.
+4. Contact IT support if needed.
+
+
+Laptop Performance Issues
+
+If your laptop is running slow:
+1. Restart your laptop.
+2. Close unused applications.
+3. Check available disk space.
+4. Run antivirus scans.
